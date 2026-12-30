@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root { font-family: 'DM Sans', sans-serif; color: #172033; background: #f4f6fb; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+a { color: #4f46e5; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+.auth-page { min-height: 100vh; display: grid; place-items: center; padding: 28px 16px; background: radial-gradient(circle at 15% 15%, #e5e9ff 0, transparent 32%), radial-gradient(circle at 85% 80%, #dff5ef 0, transparent 30%), #f5f7fc; }
+.auth-card { width: min(100%, 430px); background: #fff; border: 1px solid #e8ebf3; border-radius: 22px; padding: 38px; box-shadow: 0 22px 65px rgba(31, 42, 74, .09); }
+.logo-mark { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 14px; background: #4f46e5; color: white; font-family: Manrope, sans-serif; font-weight: 800; margin-bottom: 28px; }
+.eyebrow { color: #6864d9; font-size: 11px; letter-spacing: 1.7px; font-weight: 700; margin: 0 0 9px; }
+h1, h2 { font-family: Manrope, sans-serif; letter-spacing: -.7px; }
+.auth-card h1 { font-size: 27px; margin: 0 0 8px; }
+.muted { color: #7b8498; font-size: 14px; line-height: 1.6; margin: 0 0 27px; }
+form { display: grid; gap: 10px; }
+label { color: #394258; font-size: 13px; font-weight: 700; margin-top: 8px; }
+input { width: 100%; border: 1px solid #dfe3ed; border-radius: 10px; padding: 13px 14px; outline: none; color: #172033; background: #fff; }
+input:focus { border-color: #7770e8; box-shadow: 0 0 0 3px rgba(79, 70, 229, .10); }
+.button { border: 0; border-radius: 10px; padding: 12px 17px; font-weight: 700; cursor: pointer; transition: .15s ease; }
+.button:disabled { opacity: .65; cursor: wait; }
+.button-primary { background: #4f46e5; color: white; margin-top: 13px; }
+.button-primary:hover { background: #4038c9; }
+.button-light { background: #f0f1ff; color: #4f46e5; }
+.full-width { width: 100%; }
+.auth-footer { text-align: center; color: #7b8498; font-size: 13px; margin: 24px 0 0; }
+.error-message { color: #bd3434; background: #fff0f0; border-radius: 8px; padding: 10px 12px; font-size: 13px; margin: 8px 0; }
+.success-message { color: #14764a; background: #eafaf2; border-radius: 8px; padding: 10px 12px; font-size: 13px; margin: 8px 0; }
+.dashboard-shell { min-height: 100vh; background: #f5f7fb; }
+.topbar { height: 76px; background: white; border-bottom: 1px solid #e9ecf3; padding: 0 clamp(20px, 6vw, 90px); display: flex; align-items: center; justify-content: space-between; }
+.brand { font-family: Manrope, sans-serif; color: #18213a; font-size: 19px; font-weight: 800; }
+.brand span { color: #5a50dc; }
+.user-area { display: flex; align-items: center; gap: 18px; color: #657087; font-size: 13px; text-transform: capitalize; }
+.dashboard-content { max-width: 980px; margin: 0 auto; padding: 70px 24px; }
+.dashboard-content h1 { font-size: clamp(30px, 5vw, 42px); margin: 0 0 30px; }
+.welcome-card { background: white; border: 1px solid #e8ebf3; border-radius: 18px; padding: 30px; box-shadow: 0 12px 35px rgba(31, 42, 74, .04); }
+.card-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; background: #eafaf2; color: #16845a; font-size: 22px; font-weight: 700; }
+.welcome-card h2 { font-size: 20px; margin: 20px 0 8px; }
+.welcome-card p { color: #6d778c; line-height: 1.6; }
+.status-pill { display: inline-block; margin-top: 12px; border-radius: 30px; background: #eafaf2; color: #16845a; padding: 7px 12px; font-size: 12px; font-weight: 700; }
+.message-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; text-align: center; }
+.message-page h1 { font-size: 32px; }
+.message-page p { color: #68738a; }
+@media (max-width: 520px) { .auth-card { padding: 28px 22px; } .topbar { padding: 0 16px; } .user-area { gap: 9px; font-size: 11px; } .dashboard-content { padding-top: 48px; } }
