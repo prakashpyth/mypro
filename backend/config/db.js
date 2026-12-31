@@ -1,11 +1,11 @@
 const mongoose = require("mongoose");
-
+require("dotenv").config();
 async function connectDB() {
 
     try {
 
         await mongoose.connect(
-            "mongodb://localhost:27017/mydemo"
+            process.env.MONGO_URL
         );
 
         console.log("MongoDB Connected Successfully");
